@@ -1,5 +1,7 @@
+/*fonts link*/
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
+/*universal selector*/
 * {
     margin: 0;
     padding: 0;
@@ -7,12 +9,14 @@
     font-family: 'Poppins', sans-serif;
 }
 
+/*main container*/
 .portfolio-container {
     min-height: 100vh;
     width: 100%;
     display: flex;
 }
 
+/*navigation list*/
 .navlist {
     display: flex;
     gap: 3.5rem;
@@ -23,10 +27,12 @@
     position: fixed;
 }
 
+/* navigation list li*/
 .navlist li {
     list-style: none;
 }
 
+/*navigation list links*/
 .navlist li a {
     text-decoration: none;
     text-transform: uppercase;
@@ -35,6 +41,7 @@
     position: relative;
 }
 
+/*similar properties of both*/
 .left-container,
 .right-container {
     height: 100vh;
@@ -42,6 +49,7 @@
     align-items: center;
 }
 
+/*only this div's properties*/
 .left-container {
     background: #262525;
     width: 70%;
@@ -49,11 +57,13 @@
 
 }
 
+/*only this div's properties*/
 .right-container {
     background: linear-gradient(-45deg, #5d89ee, #262525 70%);
     width: 30%;
 }
 
+/*icons color size*/
 .icons .fa-brands {
     color: #bbbb;
     font-size: 1.7rem;
@@ -101,9 +111,7 @@
     border-radius: .5rem;
     cursor: pointer;
     transition: 0.5 ease;
-    backdrop-filter: blur(10000px);
     box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
-    background: linear-gradient(to right, #7c3aed, #3b82f6);
 }
 
 button:nth-child(1) {
@@ -129,7 +137,7 @@ button:nth-child(2):hover {
 .icons .fa-brands:hover {
     cursor: pointer;
     background: linear-gradient(#fff, #5d89ee);
-    -webkit-background-clip: text;
+    -webkit-background-clip:text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -150,7 +158,8 @@ button:nth-child(2):hover {
 .circle:nth-child(2) {
     width: 30rem;
     background-image:url("image/home.jpg") ;
-    background-size: 100%;
+    background-size: 150%;
+    background-position-x: -10rem;
     background-repeat: no-repeat;
     box-shadow: 0 0 1rem #fff, 
     inset 0 0 1rem #fff,
