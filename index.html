@@ -34,7 +34,7 @@
                 <i class="fa-brands fa-linkedin-in"></i>
             </div>
             <div class="content">
-                <p class="intro">Hi! I'm <span>Shivnath Majhi</span></p>
+                <p class="intro">Hi! I'm <span class="input">Shivnath Majhi</span></p>
                 <h1>I'm Beginner.</h1>
                 <p class="details">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Corrupti exercitationem cum est eum eos neque, in dolorum culpa tempore error vel ipsam recusandae voluptatem quos numquam sint iusto doloremque impedit?</p>
                 
@@ -46,13 +46,25 @@
         </div>
 
         <div class="right-container">
-
+<marquee behavior="alternate" direction="alternate">i am shivnath majhi</marquee>
         </div>
         <div class="design">
             <div class="circle"></div>
             <div class="circle"></div>
         </div>
     </div>
+
+    <!--typing type js cdn-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.js" integrity="sha512-tQQXRDB2wEmuJGtFrmmoFYzNTq8StA1XJrfO0OQbbTxd9G0CwaTDL6/C1y805IlvBVrMwOqob1kf6r/2U5XXVg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        var typed=new Typed(".input",{
+            strings:["Frontend Developer","UX Designer","WEB Developer"],
+            typeSpeed:70,
+            backSpeed:55,
+            loop:true
+
+        })
+    </script>
 </body>
 
 </html>
